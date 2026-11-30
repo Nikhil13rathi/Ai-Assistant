@@ -1,4 +1,4 @@
-# Enterprise AI Assistant — Phase 1
+# Enterprise AI Assistant
 
 A Java 21 / Spring Boot / Spring AI portfolio project demonstrating:
 - LLM-based HR request classification
